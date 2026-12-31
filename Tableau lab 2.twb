@@ -1,0 +1,1243 @@
+<?xml version='1.0' encoding='utf-8' ?>
+
+<!-- build 20263.26.1214.1327                               -->
+<workbook _.fcp.WorkbookFingerprinting.true...author-id='8dd8d4bd2c5e889d80eb3b5fa791abfd693e253f465d2eed23d5c8582d5fa62b' _.fcp.WorkbookFingerprinting.true...creator-author-id='8dd8d4bd2c5e889d80eb3b5fa791abfd693e253f465d2eed23d5c8582d5fa62b' _.fcp.WorkbookFingerprinting.true...creator-license-type='public' _.fcp.WorkbookFingerprinting.true...creator-machine-id='8dd8d4bd2c5e889d80eb3b5fa791abfd693e253f465d2eed23d5c8582d5fa62b' _.fcp.WorkbookFingerprinting.true...license-type='public' _.fcp.WorkbookFingerprinting.true...machine-id='8dd8d4bd2c5e889d80eb3b5fa791abfd693e253f465d2eed23d5c8582d5fa62b' original-version='18.1' source-build='2026.3.3 (20263.26.1214.1327)' source-platform='win' version='18.1' xmlns:user='http://www.tableausoftware.com/xml/user'>
+  <document-format-change-manifest>
+    <AnimationOnByDefault />
+    <IntuitiveSorting />
+    <IntuitiveSorting_SP2 />
+    <MarkAnimation />
+    <ObjectModelEncapsulateLegacy />
+    <ObjectModelExtractV2 />
+    <ObjectModelSharedDimensions />
+    <ObjectModelTableType />
+    <SchemaViewerObjectModel />
+    <SheetIdentifierTracking />
+    <VConnDownstreamExtractsWithWarnings />
+    <WindowsPersistSimpleIdentifiers />
+    <_.fcp.WorkbookFingerprinting.true...WorkbookFingerprinting />
+  </document-format-change-manifest>
+  <preferences>
+    <preference name='ui.encoding.shelf.height' value='24' />
+    <preference name='ui.shelf.height' value='26' />
+  </preferences>
+  <datasources>
+    <datasource caption='AirBnB_NYC (airbnb)' inline='true' name='federated.04m1ifw0divs541c4pdlp0c8on7o' version='18.1'>
+      <connection class='federated'>
+        <named-connections>
+          <named-connection caption='airbnb' name='excel-direct.0m8z30i097757g11gxbub0n5fgdl'>
+            <connection class='excel-direct' cleaning='no' compat='no' dataRefreshTime='' filename='C:/Users/Shravani pawar/Desktop/airbnb.xlsx' interpretationMode='0' password='' server='' validate='no' />
+          </named-connection>
+          <named-connection caption='Airbnb_listings' name='textscan.1959xn118ygha513l9v3p0k5znu9'>
+            <connection class='textscan' directory='C:/Users/Shravani pawar/Downloads' filename='Airbnb_listings.csv' password='' server='' />
+          </named-connection>
+        </named-connections>
+        <relation type='collection'>
+          <relation connection='excel-direct.0m8z30i097757g11gxbub0n5fgdl' name='AirBnB_NYC' table='[AirBnB_NYC$]' type='table'>
+            <columns gridOrigin='A1:M10001:no:A1:M2147483647:0' header='yes' outcome='2'>
+              <column datatype='integer' name='Host Id' ordinal='0' />
+              <column datatype='date' name='Host Since' ordinal='1' />
+              <column datatype='string' name='Name' ordinal='2' />
+              <column datatype='string' name='Neighbourhood' ordinal='3' />
+              <column datatype='string' name='Property Type' ordinal='4' />
+              <column datatype='integer' name='Review Scores Rating (bin)' ordinal='5' />
+              <column datatype='string' name='Room Type' ordinal='6' />
+              <column datatype='real' name='Zipcode' ordinal='7' />
+              <column datatype='integer' name='Beds' ordinal='8' />
+              <column datatype='integer' name='Number of Records' ordinal='9' />
+              <column datatype='integer' name='Number Of Reviews' ordinal='10' />
+              <column datatype='integer' name='Price' ordinal='11' />
+              <column datatype='integer' name='Review Scores Rating' ordinal='12' />
+            </columns>
+          </relation>
+          <relation connection='textscan.1959xn118ygha513l9v3p0k5znu9' name='Airbnb_listings.csv' table='[Airbnb_listings#csv]' type='table'>
+            <columns character-set='UTF-8' header='yes' locale='en_IN' separator=','>
+              <column datatype='integer' name='Host Id' ordinal='0' />
+              <column datatype='datetime' name='Host Since' ordinal='1' />
+              <column datatype='string' name='Name' ordinal='2' />
+              <column datatype='string' name='Neighbourhood ' ordinal='3' />
+              <column datatype='string' name='Property Type' ordinal='4' />
+              <column datatype='integer' name='Review Scores Rating (bin)' ordinal='5' />
+              <column datatype='string' name='Room Type' ordinal='6' />
+              <column datatype='integer' name='Zipcode' ordinal='7' />
+              <column datatype='integer' name='Beds' ordinal='8' />
+              <column datatype='integer' name='Number of Records' ordinal='9' />
+              <column datatype='integer' name='Number Of Reviews' ordinal='10' />
+              <column datatype='integer' name='Price' ordinal='11' />
+              <column datatype='integer' name='Review Scores Rating' ordinal='12' />
+            </columns>
+          </relation>
+        </relation>
+        <cols>
+          <map key='[Beds (Airbnb_listings.csv)]' value='[Airbnb_listings.csv].[Beds]' />
+          <map key='[Beds]' value='[AirBnB_NYC].[Beds]' />
+          <map key='[Host Id (Airbnb_listings.csv)]' value='[Airbnb_listings.csv].[Host Id]' />
+          <map key='[Host Id]' value='[AirBnB_NYC].[Host Id]' />
+          <map key='[Host Since (Airbnb_listings.csv)]' value='[Airbnb_listings.csv].[Host Since]' />
+          <map key='[Host Since]' value='[AirBnB_NYC].[Host Since]' />
+          <map key='[Name (Airbnb_listings.csv)]' value='[Airbnb_listings.csv].[Name]' />
+          <map key='[Name]' value='[AirBnB_NYC].[Name]' />
+          <map key='[Neighbourhood ]' value='[Airbnb_listings.csv].[Neighbourhood ]' />
+          <map key='[Neighbourhood]' value='[AirBnB_NYC].[Neighbourhood]' />
+          <map key='[Number Of Reviews (Airbnb_listings.csv)]' value='[Airbnb_listings.csv].[Number Of Reviews]' />
+          <map key='[Number Of Reviews]' value='[AirBnB_NYC].[Number Of Reviews]' />
+          <map key='[Number of Records (Airbnb_listings.csv)]' value='[Airbnb_listings.csv].[Number of Records]' />
+          <map key='[Number of Records]' value='[AirBnB_NYC].[Number of Records]' />
+          <map key='[Price (Airbnb_listings.csv)]' value='[Airbnb_listings.csv].[Price]' />
+          <map key='[Price]' value='[AirBnB_NYC].[Price]' />
+          <map key='[Property Type (Airbnb_listings.csv)]' value='[Airbnb_listings.csv].[Property Type]' />
+          <map key='[Property Type]' value='[AirBnB_NYC].[Property Type]' />
+          <map key='[Review Scores Rating (Airbnb_listings.csv)]' value='[Airbnb_listings.csv].[Review Scores Rating]' />
+          <map key='[Review Scores Rating (bin) (Airbnb_listings.csv)]' value='[Airbnb_listings.csv].[Review Scores Rating (bin)]' />
+          <map key='[Review Scores Rating (bin)]' value='[AirBnB_NYC].[Review Scores Rating (bin)]' />
+          <map key='[Review Scores Rating]' value='[AirBnB_NYC].[Review Scores Rating]' />
+          <map key='[Room Type (Airbnb_listings.csv)]' value='[Airbnb_listings.csv].[Room Type]' />
+          <map key='[Room Type]' value='[AirBnB_NYC].[Room Type]' />
+          <map key='[Zipcode (Airbnb_listings.csv)]' value='[Airbnb_listings.csv].[Zipcode]' />
+          <map key='[Zipcode]' value='[AirBnB_NYC].[Zipcode]' />
+        </cols>
+        <metadata-records>
+          <metadata-record class='capability'>
+            <remote-name />
+            <remote-type>0</remote-type>
+            <parent-name>[AirBnB_NYC]</parent-name>
+            <remote-alias />
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='integer' name='context'>1</attribute>
+              <attribute datatype='string' name='gridOrigin'>&quot;A1:M10001:no:A1:M2147483647:0&quot;</attribute>
+              <attribute datatype='boolean' name='header'>true</attribute>
+              <attribute datatype='integer' name='outcome'>2</attribute>
+            </attributes>
+          </metadata-record>
+          <metadata-record class='capability'>
+            <remote-name />
+            <remote-type>0</remote-type>
+            <parent-name>[Airbnb_listings.csv]</parent-name>
+            <remote-alias />
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='character-set'>&quot;UTF-8&quot;</attribute>
+              <attribute datatype='string' name='collation'>&quot;en_GB&quot;</attribute>
+              <attribute datatype='string' name='currency'>&quot;₹&quot;</attribute>
+              <attribute datatype='string' name='field-delimiter'>&quot;,&quot;</attribute>
+              <attribute datatype='string' name='header-row'>&quot;true&quot;</attribute>
+              <attribute datatype='string' name='locale'>&quot;en_IN&quot;</attribute>
+              <attribute datatype='string' name='single-char'>&quot;&quot;</attribute>
+            </attributes>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Host Id</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[Host Id]</local-name>
+            <parent-name>[AirBnB_NYC]</parent-name>
+            <remote-alias>Host Id</remote-alias>
+            <ordinal>0</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <object-id>[AirBnB!NYC_122BD409B85941B399E6B85B198A9A97]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Host Since</remote-name>
+            <remote-type>7</remote-type>
+            <local-name>[Host Since]</local-name>
+            <parent-name>[AirBnB_NYC]</parent-name>
+            <remote-alias>Host Since</remote-alias>
+            <ordinal>1</ordinal>
+            <local-type>date</local-type>
+            <aggregation>Year</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;DATE&quot;</attribute>
+            </attributes>
+            <object-id>[AirBnB!NYC_122BD409B85941B399E6B85B198A9A97]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Name</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[Name]</local-name>
+            <parent-name>[AirBnB_NYC]</parent-name>
+            <remote-alias>Name</remote-alias>
+            <ordinal>2</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LEN_RIN_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[AirBnB!NYC_122BD409B85941B399E6B85B198A9A97]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Neighbourhood</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[Neighbourhood]</local-name>
+            <parent-name>[AirBnB_NYC]</parent-name>
+            <remote-alias>Neighbourhood</remote-alias>
+            <ordinal>3</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LEN_RIN_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[AirBnB!NYC_122BD409B85941B399E6B85B198A9A97]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Property Type</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[Property Type]</local-name>
+            <parent-name>[AirBnB_NYC]</parent-name>
+            <remote-alias>Property Type</remote-alias>
+            <ordinal>4</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LEN_RIN_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[AirBnB!NYC_122BD409B85941B399E6B85B198A9A97]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Review Scores Rating (bin)</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[Review Scores Rating (bin)]</local-name>
+            <parent-name>[AirBnB_NYC]</parent-name>
+            <remote-alias>Review Scores Rating (bin)</remote-alias>
+            <ordinal>5</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <object-id>[AirBnB!NYC_122BD409B85941B399E6B85B198A9A97]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Room Type</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[Room Type]</local-name>
+            <parent-name>[AirBnB_NYC]</parent-name>
+            <remote-alias>Room Type</remote-alias>
+            <ordinal>6</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LEN_RIN_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[AirBnB!NYC_122BD409B85941B399E6B85B198A9A97]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Zipcode</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[Zipcode]</local-name>
+            <parent-name>[AirBnB_NYC]</parent-name>
+            <remote-alias>Zipcode</remote-alias>
+            <ordinal>7</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>15</precision>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;R8&quot;</attribute>
+            </attributes>
+            <object-id>[AirBnB!NYC_122BD409B85941B399E6B85B198A9A97]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Beds</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[Beds]</local-name>
+            <parent-name>[AirBnB_NYC]</parent-name>
+            <remote-alias>Beds</remote-alias>
+            <ordinal>8</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <object-id>[AirBnB!NYC_122BD409B85941B399E6B85B198A9A97]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Number of Records</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[Number of Records]</local-name>
+            <parent-name>[AirBnB_NYC]</parent-name>
+            <remote-alias>Number of Records</remote-alias>
+            <ordinal>9</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <object-id>[AirBnB!NYC_122BD409B85941B399E6B85B198A9A97]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Number Of Reviews</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[Number Of Reviews]</local-name>
+            <parent-name>[AirBnB_NYC]</parent-name>
+            <remote-alias>Number Of Reviews</remote-alias>
+            <ordinal>10</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <object-id>[AirBnB!NYC_122BD409B85941B399E6B85B198A9A97]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Price</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[Price]</local-name>
+            <parent-name>[AirBnB_NYC]</parent-name>
+            <remote-alias>Price</remote-alias>
+            <ordinal>11</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <object-id>[AirBnB!NYC_122BD409B85941B399E6B85B198A9A97]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Review Scores Rating</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[Review Scores Rating]</local-name>
+            <parent-name>[AirBnB_NYC]</parent-name>
+            <remote-alias>Review Scores Rating</remote-alias>
+            <ordinal>12</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <object-id>[AirBnB!NYC_122BD409B85941B399E6B85B198A9A97]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Host Id</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[Host Id (Airbnb_listings.csv)]</local-name>
+            <parent-name>[Airbnb_listings.csv]</parent-name>
+            <remote-alias>Host Id</remote-alias>
+            <ordinal>13</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[Airbnb_listings.csv_9F62C3A2622F42E7BE43DB3FE3EF0A94]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Host Since</remote-name>
+            <remote-type>135</remote-type>
+            <local-name>[Host Since (Airbnb_listings.csv)]</local-name>
+            <parent-name>[Airbnb_listings.csv]</parent-name>
+            <remote-alias>Host Since</remote-alias>
+            <ordinal>14</ordinal>
+            <local-type>datetime</local-type>
+            <aggregation>Year</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[Airbnb_listings.csv_9F62C3A2622F42E7BE43DB3FE3EF0A94]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Name</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[Name (Airbnb_listings.csv)]</local-name>
+            <parent-name>[Airbnb_listings.csv]</parent-name>
+            <remote-alias>Name</remote-alias>
+            <ordinal>15</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[Airbnb_listings.csv_9F62C3A2622F42E7BE43DB3FE3EF0A94]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Neighbourhood </remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[Neighbourhood ]</local-name>
+            <parent-name>[Airbnb_listings.csv]</parent-name>
+            <remote-alias>Neighbourhood </remote-alias>
+            <ordinal>16</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[Airbnb_listings.csv_9F62C3A2622F42E7BE43DB3FE3EF0A94]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Property Type</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[Property Type (Airbnb_listings.csv)]</local-name>
+            <parent-name>[Airbnb_listings.csv]</parent-name>
+            <remote-alias>Property Type</remote-alias>
+            <ordinal>17</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[Airbnb_listings.csv_9F62C3A2622F42E7BE43DB3FE3EF0A94]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Review Scores Rating (bin)</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[Review Scores Rating (bin) (Airbnb_listings.csv)]</local-name>
+            <parent-name>[Airbnb_listings.csv]</parent-name>
+            <remote-alias>Review Scores Rating (bin)</remote-alias>
+            <ordinal>18</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[Airbnb_listings.csv_9F62C3A2622F42E7BE43DB3FE3EF0A94]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Room Type</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[Room Type (Airbnb_listings.csv)]</local-name>
+            <parent-name>[Airbnb_listings.csv]</parent-name>
+            <remote-alias>Room Type</remote-alias>
+            <ordinal>19</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[Airbnb_listings.csv_9F62C3A2622F42E7BE43DB3FE3EF0A94]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Zipcode</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[Zipcode (Airbnb_listings.csv)]</local-name>
+            <parent-name>[Airbnb_listings.csv]</parent-name>
+            <remote-alias>Zipcode</remote-alias>
+            <ordinal>20</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[Airbnb_listings.csv_9F62C3A2622F42E7BE43DB3FE3EF0A94]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Beds</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[Beds (Airbnb_listings.csv)]</local-name>
+            <parent-name>[Airbnb_listings.csv]</parent-name>
+            <remote-alias>Beds</remote-alias>
+            <ordinal>21</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[Airbnb_listings.csv_9F62C3A2622F42E7BE43DB3FE3EF0A94]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Number of Records</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[Number of Records (Airbnb_listings.csv)]</local-name>
+            <parent-name>[Airbnb_listings.csv]</parent-name>
+            <remote-alias>Number of Records</remote-alias>
+            <ordinal>22</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[Airbnb_listings.csv_9F62C3A2622F42E7BE43DB3FE3EF0A94]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Number Of Reviews</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[Number Of Reviews (Airbnb_listings.csv)]</local-name>
+            <parent-name>[Airbnb_listings.csv]</parent-name>
+            <remote-alias>Number Of Reviews</remote-alias>
+            <ordinal>23</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[Airbnb_listings.csv_9F62C3A2622F42E7BE43DB3FE3EF0A94]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Price</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[Price (Airbnb_listings.csv)]</local-name>
+            <parent-name>[Airbnb_listings.csv]</parent-name>
+            <remote-alias>Price</remote-alias>
+            <ordinal>24</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[Airbnb_listings.csv_9F62C3A2622F42E7BE43DB3FE3EF0A94]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Review Scores Rating</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[Review Scores Rating (Airbnb_listings.csv)]</local-name>
+            <parent-name>[Airbnb_listings.csv]</parent-name>
+            <remote-alias>Review Scores Rating</remote-alias>
+            <ordinal>25</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[Airbnb_listings.csv_9F62C3A2622F42E7BE43DB3FE3EF0A94]</object-id>
+          </metadata-record>
+        </metadata-records>
+      </connection>
+      <aliases enabled='yes' />
+      <column caption='Beds (Airbnb listings.csv)' datatype='integer' name='[Beds (Airbnb_listings.csv)]' role='measure' type='quantitative' />
+      <column caption='Host_Since' datatype='date' name='[Calculation_1306783867097089]' role='dimension' type='ordinal'>
+        <calculation class='tableau' formula='IFNULL([Host Since],DATE(&quot;01-01-2010&quot;))' />
+      </column>
+      <column caption='Jpdated_naighourhood' datatype='string' name='[Calculation_1306783868260354]' role='dimension' type='nominal'>
+        <calculation class='tableau' formula='IFNULL([Neighbourhood],&quot;Unkonwn&quot;)' />
+      </column>
+      <column caption='Review Score Rating(bin)' datatype='string' name='[Calculation_1306783868768259]' role='dimension' type='nominal'>
+        <calculation class='tableau' formula='IFNULL(STR([Review Scores Rating (bin)]), &quot;Not Rated&quot;)' />
+      </column>
+      <column caption='Updated_beds' datatype='integer' name='[Calculation_1306783869411332]' role='measure' type='quantitative'>
+        <calculation class='tableau' formula='IFNULL([Beds],0)' />
+      </column>
+      <column caption='Host Id (Airbnb listings.csv)' datatype='integer' name='[Host Id (Airbnb_listings.csv)]' role='dimension' type='ordinal' />
+      <column datatype='integer' name='[Host Id]' role='dimension' type='ordinal' />
+      <column caption='Host Since (Airbnb listings.csv)' datatype='datetime' name='[Host Since (Airbnb_listings.csv)]' role='dimension' type='ordinal' />
+      <column datatype='date' hidden='true' name='[Host Since]' role='dimension' type='ordinal' />
+      <column caption='Name (Airbnb listings.csv)' datatype='string' name='[Name (Airbnb_listings.csv)]' role='dimension' type='nominal' />
+      <column caption='Neighbourhood1' datatype='string' name='[Neighbourhood ]' role='dimension' type='nominal' />
+      <column caption='Number Of Reviews (Airbnb listings.csv)' datatype='integer' name='[Number Of Reviews (Airbnb_listings.csv)]' role='measure' type='quantitative' />
+      <column caption='Number of Records (Airbnb listings.csv)' datatype='integer' name='[Number of Records (Airbnb_listings.csv)]' role='measure' type='quantitative' />
+      <column caption='Price (Airbnb listings.csv)' datatype='integer' name='[Price (Airbnb_listings.csv)]' role='measure' type='quantitative' />
+      <column caption='Property Type (Airbnb listings.csv)' datatype='string' name='[Property Type (Airbnb_listings.csv)]' role='dimension' type='nominal' />
+      <column datatype='string' name='[Property Type]' role='dimension' type='nominal' />
+      <column caption='Review Scores Rating (Airbnb listings.csv)' datatype='integer' name='[Review Scores Rating (Airbnb_listings.csv)]' role='measure' type='quantitative' />
+      <column caption='Review Scores Rating (bin) (Airbnb listings.csv)' datatype='integer' name='[Review Scores Rating (bin) (Airbnb_listings.csv)]' role='measure' type='quantitative' />
+      <column caption='Room Type (Airbnb listings.csv)' datatype='string' name='[Room Type (Airbnb_listings.csv)]' role='dimension' type='nominal' />
+      <column aggregation='Sum' caption='Zipcode (Airbnb listings.csv)' datatype='integer' default-format='*00000' name='[Zipcode (Airbnb_listings.csv)]' role='dimension' semantic-role='[ZipCode].[Name]' type='ordinal' />
+      <column aggregation='Sum' datatype='real' default-format='*00000' name='[Zipcode]' role='dimension' semantic-role='[ZipCode].[Name]' type='ordinal' />
+      <column caption='AirBnB_NYC' datatype='table' name='[__tableau_internal_object_id__].[AirBnB!NYC_122BD409B85941B399E6B85B198A9A97]' role='measure' type='quantitative' />
+      <column caption='Airbnb_listings.csv' datatype='table' name='[__tableau_internal_object_id__].[Airbnb_listings.csv_9F62C3A2622F42E7BE43DB3FE3EF0A94]' role='measure' type='quantitative' />
+      <group caption='Residential Properties' name='[Residential Properties]' name-style='unqualified' user:ui-builder='filter-group'>
+        <groupfilter function='union' user:ui-domain='database' user:ui-enumeration='inclusive' user:ui-marker='enumerate'>
+          <groupfilter function='member' level='[Property Type]' member='&quot;Apartment&quot;' />
+          <groupfilter function='member' level='[Property Type]' member='&quot;Condominium&quot;' />
+          <groupfilter function='member' level='[Property Type]' member='&quot;House&quot;' />
+          <groupfilter function='member' level='[Property Type]' member='&quot;Loft&quot;' />
+        </groupfilter>
+      </group>
+      <drill-paths>
+        <drill-path name='Jpdated_naighourhood'>
+          <field>[Zipcode]</field>
+          <field>[Calculation_1306783868260354]</field>
+        </drill-path>
+      </drill-paths>
+      <extract count='-1' enabled='true' object-id='' units='records' user-specific='false'>
+        <connection access_mode='readonly' author-locale='en_US' class='hyper' dbname='C:/Users/SHRAVA~1/AppData/Local/Temp/TableauTemp/#TableauTemp_0m6w0gc1qukn8m1aiqxab10zaklx.hyper' default-settings='hyper' schema='Extract' sslmode='' tablename='Extract' update-time='12/31/2026 08:03:38 AM' username='tableau_internal_user'>
+          <relation type='collection'>
+            <relation name='AirBnB!NYC_122BD409B85941B399E6B85B198A9A97' table='[Extract].[AirBnB!NYC_122BD409B85941B399E6B85B198A9A97]' type='table' />
+            <relation name='Airbnb_listings.csv_9F62C3A2622F42E7BE43DB3FE3EF0A94' table='[Extract].[Airbnb_listings.csv_9F62C3A2622F42E7BE43DB3FE3EF0A94]' type='table' />
+          </relation>
+          <cols>
+            <map key='[Beds (Airbnb_listings.csv)]' value='[Airbnb_listings.csv_9F62C3A2622F42E7BE43DB3FE3EF0A94].[Beds]' />
+            <map key='[Beds]' value='[AirBnB!NYC_122BD409B85941B399E6B85B198A9A97].[Beds]' />
+            <map key='[Host Id (Airbnb_listings.csv)]' value='[Airbnb_listings.csv_9F62C3A2622F42E7BE43DB3FE3EF0A94].[Host Id]' />
+            <map key='[Host Id]' value='[AirBnB!NYC_122BD409B85941B399E6B85B198A9A97].[Host Id]' />
+            <map key='[Host Since (Airbnb_listings.csv)]' value='[Airbnb_listings.csv_9F62C3A2622F42E7BE43DB3FE3EF0A94].[Host Since]' />
+            <map key='[Host Since]' value='[AirBnB!NYC_122BD409B85941B399E6B85B198A9A97].[Host Since]' />
+            <map key='[Name (Airbnb_listings.csv)]' value='[Airbnb_listings.csv_9F62C3A2622F42E7BE43DB3FE3EF0A94].[Name]' />
+            <map key='[Name]' value='[AirBnB!NYC_122BD409B85941B399E6B85B198A9A97].[Name]' />
+            <map key='[Neighbourhood ]' value='[Airbnb_listings.csv_9F62C3A2622F42E7BE43DB3FE3EF0A94].[Neighbourhood ]' />
+            <map key='[Neighbourhood]' value='[AirBnB!NYC_122BD409B85941B399E6B85B198A9A97].[Neighbourhood]' />
+            <map key='[Number Of Reviews (Airbnb_listings.csv)]' value='[Airbnb_listings.csv_9F62C3A2622F42E7BE43DB3FE3EF0A94].[Number Of Reviews]' />
+            <map key='[Number Of Reviews]' value='[AirBnB!NYC_122BD409B85941B399E6B85B198A9A97].[Number Of Reviews]' />
+            <map key='[Number of Records (Airbnb_listings.csv)]' value='[Airbnb_listings.csv_9F62C3A2622F42E7BE43DB3FE3EF0A94].[Number of Records]' />
+            <map key='[Number of Records]' value='[AirBnB!NYC_122BD409B85941B399E6B85B198A9A97].[Number of Records]' />
+            <map key='[Price (Airbnb_listings.csv)]' value='[Airbnb_listings.csv_9F62C3A2622F42E7BE43DB3FE3EF0A94].[Price]' />
+            <map key='[Price]' value='[AirBnB!NYC_122BD409B85941B399E6B85B198A9A97].[Price]' />
+            <map key='[Property Type (Airbnb_listings.csv)]' value='[Airbnb_listings.csv_9F62C3A2622F42E7BE43DB3FE3EF0A94].[Property Type]' />
+            <map key='[Property Type]' value='[AirBnB!NYC_122BD409B85941B399E6B85B198A9A97].[Property Type]' />
+            <map key='[Review Scores Rating (Airbnb_listings.csv)]' value='[Airbnb_listings.csv_9F62C3A2622F42E7BE43DB3FE3EF0A94].[Review Scores Rating]' />
+            <map key='[Review Scores Rating (bin) (Airbnb_listings.csv)]' value='[Airbnb_listings.csv_9F62C3A2622F42E7BE43DB3FE3EF0A94].[Review Scores Rating (bin)]' />
+            <map key='[Review Scores Rating (bin)]' value='[AirBnB!NYC_122BD409B85941B399E6B85B198A9A97].[Review Scores Rating (bin)]' />
+            <map key='[Review Scores Rating]' value='[AirBnB!NYC_122BD409B85941B399E6B85B198A9A97].[Review Scores Rating]' />
+            <map key='[Room Type (Airbnb_listings.csv)]' value='[Airbnb_listings.csv_9F62C3A2622F42E7BE43DB3FE3EF0A94].[Room Type]' />
+            <map key='[Room Type]' value='[AirBnB!NYC_122BD409B85941B399E6B85B198A9A97].[Room Type]' />
+            <map key='[Zipcode (Airbnb_listings.csv)]' value='[Airbnb_listings.csv_9F62C3A2622F42E7BE43DB3FE3EF0A94].[Zipcode]' />
+            <map key='[Zipcode]' value='[AirBnB!NYC_122BD409B85941B399E6B85B198A9A97].[Zipcode]' />
+          </cols>
+          <metadata-records>
+            <metadata-record class='column'>
+              <remote-name>Host Id</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[Host Id]</local-name>
+              <parent-name>[AirBnB!NYC_122BD409B85941B399E6B85B198A9A97]</parent-name>
+              <remote-alias>Host Id</remote-alias>
+              <ordinal>0</ordinal>
+              <family>AirBnB_NYC</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>15265</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[AirBnB!NYC_122BD409B85941B399E6B85B198A9A97]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Host Since</remote-name>
+              <remote-type>133</remote-type>
+              <local-name>[Host Since]</local-name>
+              <parent-name>[AirBnB!NYC_122BD409B85941B399E6B85B198A9A97]</parent-name>
+              <remote-alias>Host Since</remote-alias>
+              <ordinal>1</ordinal>
+              <family>AirBnB_NYC</family>
+              <local-type>date</local-type>
+              <aggregation>Year</aggregation>
+              <approx-count>3496</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[AirBnB!NYC_122BD409B85941B399E6B85B198A9A97]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Name</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[Name]</local-name>
+              <parent-name>[AirBnB!NYC_122BD409B85941B399E6B85B198A9A97]</parent-name>
+              <remote-alias>Name</remote-alias>
+              <ordinal>2</ordinal>
+              <family>AirBnB_NYC</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>24674</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='1' name='LEN_RIN_S2' />
+              <object-id>[AirBnB!NYC_122BD409B85941B399E6B85B198A9A97]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Neighbourhood</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[Neighbourhood]</local-name>
+              <parent-name>[AirBnB!NYC_122BD409B85941B399E6B85B198A9A97]</parent-name>
+              <remote-alias>Neighbourhood</remote-alias>
+              <ordinal>3</ordinal>
+              <family>AirBnB_NYC</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>5</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='1' name='LEN_RIN_S2' />
+              <object-id>[AirBnB!NYC_122BD409B85941B399E6B85B198A9A97]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Property Type</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[Property Type]</local-name>
+              <parent-name>[AirBnB!NYC_122BD409B85941B399E6B85B198A9A97]</parent-name>
+              <remote-alias>Property Type</remote-alias>
+              <ordinal>4</ordinal>
+              <family>AirBnB_NYC</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>19</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='1' name='LEN_RIN_S2' />
+              <object-id>[AirBnB!NYC_122BD409B85941B399E6B85B198A9A97]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Review Scores Rating (bin)</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[Review Scores Rating (bin)]</local-name>
+              <parent-name>[AirBnB!NYC_122BD409B85941B399E6B85B198A9A97]</parent-name>
+              <remote-alias>Review Scores Rating (bin)</remote-alias>
+              <ordinal>5</ordinal>
+              <family>AirBnB_NYC</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>17</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[AirBnB!NYC_122BD409B85941B399E6B85B198A9A97]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Room Type</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[Room Type]</local-name>
+              <parent-name>[AirBnB!NYC_122BD409B85941B399E6B85B198A9A97]</parent-name>
+              <remote-alias>Room Type</remote-alias>
+              <ordinal>6</ordinal>
+              <family>AirBnB_NYC</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>3</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='1' name='LEN_RIN_S2' />
+              <object-id>[AirBnB!NYC_122BD409B85941B399E6B85B198A9A97]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Zipcode</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[Zipcode]</local-name>
+              <parent-name>[AirBnB!NYC_122BD409B85941B399E6B85B198A9A97]</parent-name>
+              <remote-alias>Zipcode</remote-alias>
+              <ordinal>7</ordinal>
+              <family>AirBnB_NYC</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>257</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[AirBnB!NYC_122BD409B85941B399E6B85B198A9A97]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Beds</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[Beds]</local-name>
+              <parent-name>[AirBnB!NYC_122BD409B85941B399E6B85B198A9A97]</parent-name>
+              <remote-alias>Beds</remote-alias>
+              <ordinal>8</ordinal>
+              <family>AirBnB_NYC</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>18</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[AirBnB!NYC_122BD409B85941B399E6B85B198A9A97]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Number of Records</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[Number of Records]</local-name>
+              <parent-name>[AirBnB!NYC_122BD409B85941B399E6B85B198A9A97]</parent-name>
+              <remote-alias>Number of Records</remote-alias>
+              <ordinal>9</ordinal>
+              <family>AirBnB_NYC</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>1</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[AirBnB!NYC_122BD409B85941B399E6B85B198A9A97]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Number Of Reviews</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[Number Of Reviews]</local-name>
+              <parent-name>[AirBnB!NYC_122BD409B85941B399E6B85B198A9A97]</parent-name>
+              <remote-alias>Number Of Reviews</remote-alias>
+              <ordinal>10</ordinal>
+              <family>AirBnB_NYC</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>194</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[AirBnB!NYC_122BD409B85941B399E6B85B198A9A97]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Price</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[Price]</local-name>
+              <parent-name>[AirBnB!NYC_122BD409B85941B399E6B85B198A9A97]</parent-name>
+              <remote-alias>Price</remote-alias>
+              <ordinal>11</ordinal>
+              <family>AirBnB_NYC</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>507</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[AirBnB!NYC_122BD409B85941B399E6B85B198A9A97]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Review Scores Rating</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[Review Scores Rating]</local-name>
+              <parent-name>[AirBnB!NYC_122BD409B85941B399E6B85B198A9A97]</parent-name>
+              <remote-alias>Review Scores Rating</remote-alias>
+              <ordinal>12</ordinal>
+              <family>AirBnB_NYC</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>56</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[AirBnB!NYC_122BD409B85941B399E6B85B198A9A97]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Host Id</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[Host Id (Airbnb_listings.csv)]</local-name>
+              <parent-name>[Airbnb_listings.csv_9F62C3A2622F42E7BE43DB3FE3EF0A94]</parent-name>
+              <remote-alias>Host Id</remote-alias>
+              <ordinal>13</ordinal>
+              <family>Airbnb_listings.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>100</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[Airbnb_listings.csv_9F62C3A2622F42E7BE43DB3FE3EF0A94]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Host Since</remote-name>
+              <remote-type>135</remote-type>
+              <local-name>[Host Since (Airbnb_listings.csv)]</local-name>
+              <parent-name>[Airbnb_listings.csv_9F62C3A2622F42E7BE43DB3FE3EF0A94]</parent-name>
+              <remote-alias>Host Since</remote-alias>
+              <ordinal>14</ordinal>
+              <family>Airbnb_listings.csv</family>
+              <local-type>datetime</local-type>
+              <aggregation>Year</aggregation>
+              <approx-count>97</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[Airbnb_listings.csv_9F62C3A2622F42E7BE43DB3FE3EF0A94]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Name</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[Name (Airbnb_listings.csv)]</local-name>
+              <parent-name>[Airbnb_listings.csv_9F62C3A2622F42E7BE43DB3FE3EF0A94]</parent-name>
+              <remote-alias>Name</remote-alias>
+              <ordinal>15</ordinal>
+              <family>Airbnb_listings.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>100</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RGB' />
+              <object-id>[Airbnb_listings.csv_9F62C3A2622F42E7BE43DB3FE3EF0A94]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Neighbourhood </remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[Neighbourhood ]</local-name>
+              <parent-name>[Airbnb_listings.csv_9F62C3A2622F42E7BE43DB3FE3EF0A94]</parent-name>
+              <remote-alias>Neighbourhood </remote-alias>
+              <ordinal>16</ordinal>
+              <family>Airbnb_listings.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>3</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RGB' />
+              <object-id>[Airbnb_listings.csv_9F62C3A2622F42E7BE43DB3FE3EF0A94]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Property Type</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[Property Type (Airbnb_listings.csv)]</local-name>
+              <parent-name>[Airbnb_listings.csv_9F62C3A2622F42E7BE43DB3FE3EF0A94]</parent-name>
+              <remote-alias>Property Type</remote-alias>
+              <ordinal>17</ordinal>
+              <family>Airbnb_listings.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>3</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RGB' />
+              <object-id>[Airbnb_listings.csv_9F62C3A2622F42E7BE43DB3FE3EF0A94]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Review Scores Rating (bin)</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[Review Scores Rating (bin) (Airbnb_listings.csv)]</local-name>
+              <parent-name>[Airbnb_listings.csv_9F62C3A2622F42E7BE43DB3FE3EF0A94]</parent-name>
+              <remote-alias>Review Scores Rating (bin)</remote-alias>
+              <ordinal>18</ordinal>
+              <family>Airbnb_listings.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>8</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[Airbnb_listings.csv_9F62C3A2622F42E7BE43DB3FE3EF0A94]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Room Type</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[Room Type (Airbnb_listings.csv)]</local-name>
+              <parent-name>[Airbnb_listings.csv_9F62C3A2622F42E7BE43DB3FE3EF0A94]</parent-name>
+              <remote-alias>Room Type</remote-alias>
+              <ordinal>19</ordinal>
+              <family>Airbnb_listings.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>3</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RGB' />
+              <object-id>[Airbnb_listings.csv_9F62C3A2622F42E7BE43DB3FE3EF0A94]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Zipcode</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[Zipcode (Airbnb_listings.csv)]</local-name>
+              <parent-name>[Airbnb_listings.csv_9F62C3A2622F42E7BE43DB3FE3EF0A94]</parent-name>
+              <remote-alias>Zipcode</remote-alias>
+              <ordinal>20</ordinal>
+              <family>Airbnb_listings.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>51</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[Airbnb_listings.csv_9F62C3A2622F42E7BE43DB3FE3EF0A94]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Beds</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[Beds (Airbnb_listings.csv)]</local-name>
+              <parent-name>[Airbnb_listings.csv_9F62C3A2622F42E7BE43DB3FE3EF0A94]</parent-name>
+              <remote-alias>Beds</remote-alias>
+              <ordinal>21</ordinal>
+              <family>Airbnb_listings.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>5</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[Airbnb_listings.csv_9F62C3A2622F42E7BE43DB3FE3EF0A94]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Number of Records</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[Number of Records (Airbnb_listings.csv)]</local-name>
+              <parent-name>[Airbnb_listings.csv_9F62C3A2622F42E7BE43DB3FE3EF0A94]</parent-name>
+              <remote-alias>Number of Records</remote-alias>
+              <ordinal>22</ordinal>
+              <family>Airbnb_listings.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>1</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[Airbnb_listings.csv_9F62C3A2622F42E7BE43DB3FE3EF0A94]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Number Of Reviews</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[Number Of Reviews (Airbnb_listings.csv)]</local-name>
+              <parent-name>[Airbnb_listings.csv_9F62C3A2622F42E7BE43DB3FE3EF0A94]</parent-name>
+              <remote-alias>Number Of Reviews</remote-alias>
+              <ordinal>23</ordinal>
+              <family>Airbnb_listings.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>26</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[Airbnb_listings.csv_9F62C3A2622F42E7BE43DB3FE3EF0A94]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Price</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[Price (Airbnb_listings.csv)]</local-name>
+              <parent-name>[Airbnb_listings.csv_9F62C3A2622F42E7BE43DB3FE3EF0A94]</parent-name>
+              <remote-alias>Price</remote-alias>
+              <ordinal>24</ordinal>
+              <family>Airbnb_listings.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>86</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[Airbnb_listings.csv_9F62C3A2622F42E7BE43DB3FE3EF0A94]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Review Scores Rating</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[Review Scores Rating (Airbnb_listings.csv)]</local-name>
+              <parent-name>[Airbnb_listings.csv_9F62C3A2622F42E7BE43DB3FE3EF0A94]</parent-name>
+              <remote-alias>Review Scores Rating</remote-alias>
+              <ordinal>25</ordinal>
+              <family>Airbnb_listings.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>18</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[Airbnb_listings.csv_9F62C3A2622F42E7BE43DB3FE3EF0A94]</object-id>
+            </metadata-record>
+          </metadata-records>
+        </connection>
+      </extract>
+      <layout dim-ordering='alphabetic' measure-ordering='alphabetic' show-structure='true' />
+      <semantic-values>
+        <semantic-value key='[Country].[Name]' value='&quot;India&quot;' />
+      </semantic-values>
+      <object-graph>
+        <objects>
+          <object caption='AirBnB_NYC' id='AirBnB!NYC_122BD409B85941B399E6B85B198A9A97'>
+            <properties context=''>
+              <relation connection='excel-direct.0m8z30i097757g11gxbub0n5fgdl' name='AirBnB_NYC' table='[AirBnB_NYC$]' type='table'>
+                <columns gridOrigin='A1:M10001:no:A1:M2147483647:0' header='yes' outcome='2'>
+                  <column datatype='integer' name='Host Id' ordinal='0' />
+                  <column datatype='date' name='Host Since' ordinal='1' />
+                  <column datatype='string' name='Name' ordinal='2' />
+                  <column datatype='string' name='Neighbourhood' ordinal='3' />
+                  <column datatype='string' name='Property Type' ordinal='4' />
+                  <column datatype='integer' name='Review Scores Rating (bin)' ordinal='5' />
+                  <column datatype='string' name='Room Type' ordinal='6' />
+                  <column datatype='real' name='Zipcode' ordinal='7' />
+                  <column datatype='integer' name='Beds' ordinal='8' />
+                  <column datatype='integer' name='Number of Records' ordinal='9' />
+                  <column datatype='integer' name='Number Of Reviews' ordinal='10' />
+                  <column datatype='integer' name='Price' ordinal='11' />
+                  <column datatype='integer' name='Review Scores Rating' ordinal='12' />
+                </columns>
+              </relation>
+            </properties>
+            <properties context='extract'>
+              <relation name='AirBnB!NYC_122BD409B85941B399E6B85B198A9A97' table='[Extract].[AirBnB!NYC_122BD409B85941B399E6B85B198A9A97]' type='table' />
+            </properties>
+          </object>
+          <object caption='Airbnb_listings.csv' id='Airbnb_listings.csv_9F62C3A2622F42E7BE43DB3FE3EF0A94'>
+            <properties context=''>
+              <relation connection='textscan.1959xn118ygha513l9v3p0k5znu9' name='Airbnb_listings.csv' table='[Airbnb_listings#csv]' type='table'>
+                <columns character-set='UTF-8' header='yes' locale='en_IN' separator=','>
+                  <column datatype='integer' name='Host Id' ordinal='0' />
+                  <column datatype='datetime' name='Host Since' ordinal='1' />
+                  <column datatype='string' name='Name' ordinal='2' />
+                  <column datatype='string' name='Neighbourhood ' ordinal='3' />
+                  <column datatype='string' name='Property Type' ordinal='4' />
+                  <column datatype='integer' name='Review Scores Rating (bin)' ordinal='5' />
+                  <column datatype='string' name='Room Type' ordinal='6' />
+                  <column datatype='integer' name='Zipcode' ordinal='7' />
+                  <column datatype='integer' name='Beds' ordinal='8' />
+                  <column datatype='integer' name='Number of Records' ordinal='9' />
+                  <column datatype='integer' name='Number Of Reviews' ordinal='10' />
+                  <column datatype='integer' name='Price' ordinal='11' />
+                  <column datatype='integer' name='Review Scores Rating' ordinal='12' />
+                </columns>
+              </relation>
+            </properties>
+            <properties context='extract'>
+              <relation name='Airbnb_listings.csv_9F62C3A2622F42E7BE43DB3FE3EF0A94' table='[Extract].[Airbnb_listings.csv_9F62C3A2622F42E7BE43DB3FE3EF0A94]' type='table' />
+            </properties>
+          </object>
+        </objects>
+      </object-graph>
+    </datasource>
+  </datasources>
+  <worksheets>
+    <worksheet name='Sheet 1'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='AirBnB_NYC (airbnb)' name='federated.04m1ifw0divs541c4pdlp0c8on7o' />
+          </datasources>
+          <datasource-dependencies datasource='federated.04m1ifw0divs541c4pdlp0c8on7o'>
+            <column caption='Jpdated_naighourhood' datatype='string' name='[Calculation_1306783868260354]' role='dimension' type='nominal'>
+              <calculation class='tableau' formula='IFNULL([Neighbourhood],&quot;Unkonwn&quot;)' />
+            </column>
+            <column datatype='string' name='[Neighbourhood]' role='dimension' type='nominal' />
+            <column datatype='integer' name='[Price]' role='measure' type='quantitative' />
+            <column datatype='string' name='[Room Type]' role='dimension' type='nominal' />
+            <column-instance column='[Calculation_1306783868260354]' derivation='None' name='[none:Calculation_1306783868260354:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Room Type]' derivation='None' name='[none:Room Type:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Price]' derivation='Sum' name='[sum:Price:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.04m1ifw0divs541c4pdlp0c8on7o].[none:Room Type:nk]'>
+            <groupfilter function='union' user:ui-domain='database' user:ui-enumeration='inclusive' user:ui-marker='enumerate'>
+              <groupfilter function='member' level='[none:Room Type:nk]' member='&quot;Entire home/apt&quot;' />
+              <groupfilter function='member' level='[none:Room Type:nk]' member='&quot;Private room&quot;' />
+            </groupfilter>
+          </filter>
+          <shelf-sorts>
+            <shelf-sort-v2 dimension-to-sort='[federated.04m1ifw0divs541c4pdlp0c8on7o].[none:Calculation_1306783868260354:nk]' direction='DESC' is-on-innermost-dimension='true' measure-to-sort-by='[federated.04m1ifw0divs541c4pdlp0c8on7o].[sum:Price:qk]' shelf='rows' />
+          </shelf-sorts>
+          <slices>
+            <column>[federated.04m1ifw0divs541c4pdlp0c8on7o].[none:Room Type:nk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-cull' value='true' />
+                <format attr='mark-labels-show' value='false' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.04m1ifw0divs541c4pdlp0c8on7o].[none:Calculation_1306783868260354:nk]</rows>
+        <cols>[federated.04m1ifw0divs541c4pdlp0c8on7o].[sum:Price:qk]</cols>
+      </table>
+      <simple-id uuid='{917C5B6C-B88D-4476-B101-4032A1130F7A}' />
+    </worksheet>
+  </worksheets>
+  <windows saved-dpi-scale-factor='1.25' source-height='37'>
+    <window class='worksheet' maximized='true' name='Sheet 1'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card param='[federated.04m1ifw0divs541c4pdlp0c8on7o].[none:Room Type:nk]' type='filter' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <highlight>
+          <color-one-way>
+            <field>[federated.04m1ifw0divs541c4pdlp0c8on7o].[none:Calculation_1306783868260354:nk]</field>
+            <field>[federated.04m1ifw0divs541c4pdlp0c8on7o].[none:Room Type:nk]</field>
+            <field>[federated.04m1ifw0divs541c4pdlp0c8on7o].[none:Zipcode:ok]</field>
+            <field>[federated.04m1ifw0divs541c4pdlp0c8on7o].[yr:Calculation_1306783867097089:ok]</field>
+          </color-one-way>
+        </highlight>
+      </viewpoint>
+      <simple-id uuid='{9DE5419A-A5B4-445B-8165-8081FE919C91}' />
+    </window>
+  </windows>
+  <thumbnails>
+    <thumbnail height='187' name='Sheet 1' width='192'>
+      iVBORw0KGgoAAAANSUhEUgAAAMAAAAC7CAYAAAAzOZEFAAAACXBIWXMAABJ0AAASdAHeZh94
+      AAAbP0lEQVR4nO2de1iUZf7/X+s4MjgOx1QkJUE0PCDjAVPDfngIwnXFXJO1ZDXTzbJvalmW
+      9bXW9VCr6c9dW3czS9bN1SwVS0nW1PDQGiooiCToIBQQ57Nj4xPfP2aAGeQwOjgIz/26rq7L
+      nrnv576fh/v93MfP5/Or6urqagQCmdKhtSsgELQmQgACWSMEIJA1QgACWSMEIJA1QgACWSME
+      IJA1QgACWSMEIJA1QgACWSMEIJA1QgACWSMEIJA1QgACWSMEIJA1QgACWSMEIJA1QgACWSME
+      IJA1QgACWSMEIJA1QgACWSMEIJA1QgACWSMEIJA1QgACWSMEIJA1QgBtjKqqqtauwj1FeXm5
+      TfmFAASyRghAIGs6tnYFBLdP+LKdrV2FdkP77wEMlZTrpdauheAexT4CyIwjKiqKvQlFjSTI
+      5fSuKKKi4shs6bIv7mTD0fyWvqugnWAfARSloXPozI/7jjfcwDNPczC/Mw66NBqTSGuTuHUF
+      MbkN/JAbw4qtiXavj6BlsNsQqIPzcAK7nyOhAQVkJpyje+BwnNv/gExwj2HHSbAjw0d7sSIh
+      k3AvL7PrmSSc82L0ckdyDpmnlyhIjmXfF3FcKQNwoKv2N/x+2jDuU9RkjWN/oTcBlaf4/HA8
+      upwbOPQOYs6LEQxQm9+qjGsnvmk0jVSQTOy+L4gzFoRDVy2/+f00ht2ngNIL7N+XQPrVYq7v
+      iyLP0ZjHe+wsemdEcTTlB4qzHImKOm/8wXUIUyYPxplKsk58ye7DieTfAHCiz4QnmDHel5qq
+      lV7Yz/nOI3FO28/BY8lklYP7wCk8Nz8YTwUCO2DXVSCF/zC8PjuDLtwL75qLujOc7zuKSQrI
+      sUhdQUG5J4+9uIKeaiVIejJi1rN2l5rVT/qhAChK46uoOEqfms2zb0SgVkqUndjMiuhU1j3p
+      V3un3OPR/HfaTJ7/3whUConsL1exNjqVDaY0FQXleD72Iit6qlEioc+IYf3aXahXP4lfl36M
+      DffCfaeOn8aHM66r8Z5KNXRyDye8xxF0X3cnPHyg6SFVdAGgkEICmfXaNNxVCjAUE//Pd9h8
+      bClLgt0AuP5jIrtPZDFx5u9YvHouKoWB9N1/ZMfxISwJdr5LfwWBOfYddCj8GeWXTIKu7pIu
+      IRmfoQ9y6wfPGb9RAcbGD6BQ0TsslD7pOsyntB6hc4kM7IkxmQIn3z44Xddb3MkjOJKIwB6o
+      FMY0nsMDcTVL4+w3ioCeaowlKVD1DiO0Tzq6fGO5GhcX1MoOOGpccHEx/qdWglLtgovGkQ5K
+      de11F43K9CxeaIN8jI0fQOlKYNgYKq5YjgG1TywgrL+7qW5KfPt6U3X9+u2+WcEdYud9AAUP
+      DvXhk29TmertB+hISPZl+NRG+nupjGsXz5CQkEUpAIVco/9dqJdE2bWLnElIIMtYEIXXsL0k
+      Qx6p353lfHoeeoDrP1Cq7GnrXQUtiN03whQDhjPwk3Ok4oefLoFk36FMbSihPontf9qDFBbJ
+      xPChdALgIjv/UtbCNdKTtP1P7JHCiJwYzlBjQVzc+RdsKin3MO/+NRm/6dMIDTcOisg/gi7O
+      1voKWpJW2An2Y9SwTzmZIkFiMoNGNdj8IfU7royax9tBnmYX1Shta5YNFcR3V0Yx7+0gLEpS
+      YlNJuQmncJ36BuEBZr2b3lEGO49ti1b5e3gPDyDz3D7OZAQw3LuRRAoFFSUl1O3hGsiLP8vV
+      Fq+NAkVFCSVmm8WGvHjO1ivI2fU6l9Mrb83u4oJbehrp9TabFYqOFJeU1l2Qyrh85iLFLVdx
+      QQvQOmeBvIYwMHUV8YFvMLOxNANCCDm4nuXrH6Sf+89kpRTzwLTh9KK6hSszgJCQg6xfvp4H
+      +7nzc1YKxQ9MY3gvLEryDo3AefVbrDzvT/cb6agf/RNP+gOqEUwdG2fK70BB4YM8/dIEPB6e
+      SPfVq1mZ6k+vToWkZ3Zk9ISeOP/UwtUX2MSvqqurW7pFtSAS+vJy9JIStUvNKs1dKklfTrle
+      Qql2Qd1oQQYqSyoxKNW41EtkzA8qjQaVol56hQpN7eqQbVRVVTFj5f4WuJMA7vnToApUGhdU
+      9ihJpcGl2YKUqF1cbiN/4+kF9wb3eA8gqE9VVRWdO3du7WrcM5SXl6PRaO44v1iUEMgaIQCB
+      rBECEMgaIQCBrLnHV4EEDSFsglsO0QNYi6SnvNLQVALTnoXdaiRoAdpED5AZF8VRnfkVFd0G
+      BDJS64Pr3dwdMyf/KBsO9GD5M9rGEnB0wwfwh+WEedipTgKbaRMCKErToXlkUa0xChW5nDv5
+      Ke/8J4CFS8OE9ZTgjmkjQyBLYxSXnn6Mi1jEFKdYjqW1dt0EbZk20QM0jgqVQ82/M4nbX0LA
+      5MF0TP+af+8+TOXIl1g4tivGk6Q72brrPIUA7n5MmTmLoF5m4ydDHvE7t7LrfCHGJFOYOSuI
+      Xk0MsSpTDnKoVMuvR3niUO+3vPjdnOw4nseHuFlczz29iyS3KTza10HYBN8DtE0BSHpyvv2I
+      2JsTebb2OHURaYk5eHqd4+NoCItcTICnsfEVHdvIeykjeXlNJN2UYMg7wZb31lK1eBkhHsa8
+      xza+R8rIl1kT2Q0lBvJObOG9tVUsXhZCQ0N6KTuGTV/8isgltzZ+gG69upC06TjDhoRT5wIg
+      k9NfZOH8ijGHsAlufdqIAHI5tOF14joAGKgocmRQ5DyWLvKyPChX/DVbDo1n4Zvm84JUvvqy
+      M1NXBtHN9DVXdgtiztQLvHkklZAn/SD1K77sPJWVQd1MJ06VdAuaw9QLb3IkNQQz+3oApLKz
+      bNuSTeiSZxr/UnuMJdTzTeJSJjFzgCmR7gzxnmN406xtG22Ca/7PZBOccx0QArAHbUQAHoQu
+      Nq2uSHrKywu4+k0076zvyx8WhtQ1QtVDzFtSb1Kcn0mGmy+P1jupqfIbgMchHbn4ocjMwM33
+      0XqnTlX4DfDgkC4X/Ex9gKGSkrx4Pn/vP3guXIpWTROoGB6sZfexM0wb8BAqIPXbU3iPftcu
+      p1sF1tFGJsFmKFRoXHoSEL6AWb2PsuO4mdWVYxe61P8iSxI3nTTccl6wiwan2iQ3cWrgRGEX
+      jZPlhazTREcf47LzQAZ1bX6QrhjwCGOyj3GyCJBSOHNRyyh/Mbi/l2h7AjCjSxdN8y5Euvbg
+      /gwdGfWvZ15D5+aCC9C1x/1k6G5JQeY1HW7m5/l9xjFr3issn1jAprUxZDe76eXFmLFw9Hgm
+      0vfnuDrsYQaI9n9P0WYFYCiOZ39sFQEDm9l1Uvjz8NDz7InJrrMvlso4ceAUvkFDUAEK/4cZ
+      en4PMWYtWio7wYFTvgQNuXXAotbO5o3QbN5fF9usCNweDsX7u6/YdiSNgEYNoAWtRRuZA5hP
+      gsFQUQHu3gTNepVJXk3nBAV+EQsZ/f77LE/uTb9uUHj5ewwj5vOC1tS4FX5ELBzN++8vJ7l3
+      P7pRyOXvDYyY/wLaBgfsCpyGzWZB+V/Z8g8NC54dVeeusT4qLY+O+IxVqWNZ02xdBfZGRhZh
+      dWd1FCoNGlUDLVbSU16uR0JRz7bXNoq+fpctzGPpeLfmEzeDsAluWdpID9ASWGFfrFChad4w
+      +PYwpHDwm/sIXWZ74xe0PDLqAexNPkc3ruer7I4MmvEakU2vmVqNsAm2xFabYCGANoYQgCXC
+      KF4gsAEhAIGsEQIQyBoZrQK1H4RN8O0Rvfp3jf4megCBrGmHPYBEwdnP+OcX58jMq6Kjsyd+
+      E37L9OB+OIlzOIJ6tDMBSGTHvMufLwzk2YUr6e+qRNLncG7nZlZtm8ryZ7S0zGq8oL3QvoZA
+      RcfZcaw385eE09/kLkKh6kHg7EWEFf+LvSnCZ4nAknbVA5ReOENV8Ez8bhnquDFmQn8WfZvE
+      jAFaFEBm3H5KAiYz2Nk8/36+4f8xueaiVMDZHVv4NLmEDoB60HTmP2kWpxiJgrM72PJpMiXG
+      BEyf/6QxvjBgtFMuxDugklOfHyZel8MNh94EzXmRiNogxWUkffEhn5/O5wbg0LU/Yyb/lvG+
+      oq+yB+1KALoradw/rOHj0Yr7e9Fjfw75aPEAitISyelnKYDrPyaSyAiTAPQkbV/LofteYOW7
+      vVAiURa/lXXbO7Fstj8qQJ+0nbWH7uOFle/SSwlSWTxb122n07LZ+KsAikj7Koq40qeY/ewb
+      RKiVSGUn2LwimtR1T+IHFB3bzF7D47y0sh9OCgl94WWOpmSDb9+7/r4E7W0IRGccGzvLpqmz
+      ALOKpJ189Ms0ng/SUFlSQklJOb/0nU6ofjM7kwCS2PnRL0x7PghNZQklJSWU/9KX6aF6NhsT
+      GPEIZW5kYG28Y4WTL32crlMTpdi5/2A6nvw3n8aeJPWHKnDpT9gY0fjtRbvqAZxdVWTnloJf
+      AwblOTn86NYDq+O1SBLSD98RHZ1ied3xIXycASQk6Qe+i47GMoUjD/lYb9Cu8Axj2dqRXL2U
+      wIXoTXyo+5mAmS8SqXW1+h6CO6ddCcB7gD8/Rp+hKHg8loePJXQJ53Af9Ir1BunduuPm5k7E
+      rFGN5OlGdzc33CNmMcrWE9RKV3wGj8Nn8DimVJ7lg7eiSdLOxt/G2wqap30NgfweI1yxj79/
+      mYW5G9vKlF18fHoAk8bUfZkVinyycy1io/L9FbMgpp7DeajoAJ9dsgyNasi7jK4UwJPhDxVx
+      4LNLVFom4LKuFGvJzcqwdKirckSc9bQf7aoHADeCF76KtHkTr7zRnYH93Pk5O4nUDBcee/t1
+      i9WhASET+eLPy1k/sB+ach1Xb/Qh8D7zT7kHIc8/zo7332JJJ2/8PSE7JZMqr/HMeaafMUXI
+      8zy+433eWtIJb2MCMqu8GD/nGfpZW+WMA6zalIurry/unSrISsqm58xl4utvJ9qtPYChsoRK
+      A6BQ0eHKJ6w62J0XXplk6erQUElJpQEaCHt6672aMJM03adRU8vma2sMp2qFKaYwibx9ZHkW
+      SKk2OdLVqHDSzmbh8Mt8sPWk0TdoXSJjmiYaf929mmiYpvvcWeOHmnCqTZYhuCu02x6gvSIs
+      wiwRFmECgQ0IAQhkjRCAQNYIAQhkTTvbB5AH1ppENrX8JzAiegCBrJFxD5BJXNRRLKOvdmNA
+      4Ei0Pq7YK/qqoHWRsQCKSNNpeGTROOqir57j5Kfv8J+AhSwN80TsSbV/5D0E6uCIxqUu/GpP
+      v3FELJqCU+wxRPRVeSDjHqAJVKq6yI+lF9h/3oXJj9xv8jaRyP1PrCFiIM2HVi29wP7znRnp
+      nMb+g8dINsZBZcpz8wn2VED5JWKidTzw+ERqLCSRsjm19zyuoWH0v/MNToGVyLsHqIekz+HE
+      R7HcnDia2lgu138kMS2f7Nh1bDiuYvzcpUzqBzWhVeO9n2HNunWsW7eGZ/wusGltLLnmeXd/
+      zO7s3jy+eDX//29/Y+2sbhzecZxSAE1/Hun/Azt3JpqOVOtJ2v53kr0fEY3fTsi7B8g9xIbX
+      44xfAUMFRY6DiJy3lEVe9SxcLv2bLcxk2SIztyrWhlbVPsGCujioKH374l2VQ00gVPWwp5ia
+      uILNx7x4zmUve6SpLBkmDOLthbwF4BHK4uVhGKOvllNecJVvot9hfd8/sDDEbBLcawpL6vkU
+      yrc2tGqzqNHOfpqUZW/xmnMory8VvovsiRgCmVCoNLj0DCB8wSx6H92BefRVunS5pVFaHVrV
+      KpxwdVOgUIh1J3sjBHALXeiiqaL56KtWhlZtFgld9D9IGPIarw1JYOP2pFqPEYK7jxCABQaK
+      4/cTWxVA89FXby+0amNUJm7j44LJLAzxwCNkIVMq/sUniZXNZxS0CPKeA5hPgjFgjL4axKxX
+      J9F89NXbDa16K1JZPJ/sgalLh5mGWGpGPT2DlBWb+fr+xYy3Ihq9wDaERZit3KXQqo1xOzbB
+      cjgMZ6tFmLx7gJbgboRWFdgN0QO0MYRNsCXCJlggsAEhAIGsEQIQyBohAIGsEatAbZCmbILl
+      sPTZkogewBpq1/rtgKGScr2IZWYvbqMHqCTrxJfsPpxI/g1w6OqDdkQI40Y90PbCj2bGEZXR
+      m1mPNLvfayT/KBs+gD+YTo7eVS7uZEPOr1kedtdLEmB1D6AnadsKtqT7MP2VFaxZ+RYvzxzP
+      fT9+yrava80/yI1ZwdbEO6uILXlvm6I0TqUV2akwwb2MdT2AdJFvv3+Ip9cE0hMAJZpuPgRF
+      vELQ3aydQHCXsX4IpK/iugQNu0owuhhJ+aGYLMcoos4br7oOmWKMuFiZxYkvd3M40RgKFKc+
+      THhihikUaDN5gcr0GLZFHSPzJtDRi+BZswmrDSNayoX95+k80pm0/Qc5lpxFOe4MnPIc84Ot
+      9ewgUZb0BR9+fpp8Y6xS+o+ZzG/H+zZinCJRkBzLvi/iuFIG4EBX7W/4/TSzEKqZcewv9Cag
+      8hSfH45Hl3MDh95BzHkxos7+FzDkxbPnXwdIzL8BONGnl4E6e0zB3cY6ASgGMirg33z0Vw2R
+      EaEM6qGq17B6MCw8nB5HdHzdPZzwgaZsqi7GfxQWQuAsXpvmjkoBhuJ4/vnOZo4tXUKwWzN5
+      c2PZuCWb0DdWs8BJAYYsotduJHbOMkI8AK7zY+JuTmRNZObvFrN6rgqFIZ3df9zB8SFLCLYm
+      Xl3RMTbvNfD4Syvp56RA0hdy+WgK2fjScLzGCgrKPXnsxRXG6I+SnoyY9azdpWb1k37Gd1OU
+      xldRcZQ+NZtn34hArZQoO7GZFdGprDPZS0rZMazdqOORRa8xrYcKhaSn8Jt/8P4Nq/4qghbA
+      yjmACv/Za3j1YT1fb3qFRUvW8GHMefJqA3EZAzxoHDvUBaYwDxjhpSXIx732pKTSNZCwMRVc
+      yWw+b+qRWLrPmM2wmpm2sheTJnYn9kiqWf20PLEgjP7uJmEqfenr3bxRSy15P5Hr4UMfUxkK
+      lTv9w8Y00vgBnPEbFVAb+hSFit5hofRJ15FvlsojdC6RgT0xJlPg5NsHp+s15i56zuz7L37z
+      nyWo5oOiUOHu1sXKSgtagttYBVLSLTCClwIjMBRf5XTs57z35lHCFv6P0cVHMxjyUvnu7HnS
+      84wN4PoPpSh7Npcrn8wMNzweLqekxOyy2pUuGZnk41fr1Mom+gYTsufPrPwwjwlB/gzu3aP5
+      aC9SGdcuniEhIcvo4YFCrtG/6TwWpJKcFcA477a2hNa+uKONMKWrcQI8xGsTr8WmEDy76ZBu
+      uYff5a/JfkyfFkq46QOXf0RHXLMlSUg3y7j0dTQF9dqJ9yBfOt1J5RtC4UnYsrWMvHqJhAvR
+      bPpQx88BM3kxUkuD0Xr1SWz/0x6ksEgmhg811eMiO/9SdnvlOjriaHPlBbZg006w2rsPXU8W
+      UorRxUfD5JJwypWpb4QTYNaI9Y7WjL660s3jV1wfO4upd31iqMTVZzDjfAYzbkolZz94i+gk
+      LQ1qO/U7royax9tBnmYX1Si5HQGocCzLJlcCD9EJtBrWzQHyzxB74hplFhuUlVw6/F86Dvar
+      bfwuLm6kp6XX2zFVoOhYTImZlwWp7DJnLhZbpGos78ARvpzac4QC8x+kMi6n59Ji5GaRYRms
+      F8emjtwrFFSUlJjV1UBe/Fmu3lahfRk69DIHY7Mt75Nb2EQeQUtjXQ+g8USj+4jluwpw6OJI
+      B+AXgwFN4BwWh9TtWKpGTGVs3HqWr3+Qfg4FFD74NC9N8ODhid1ZvXolqf696FSYTmbH0Uzo
+      6cxPZkU0llel/R3zc7ayYelR3B/0RVOuI/2njgyascD6WLzNksGBVZvIdfXF170TFVlJZPec
+      ybLGRnYDQgg5aKqr+89kpRTzwLTh9OJ2bIsU+IXPY+CmP/Py2b4M6QVZKcX09deAe0s8k8Aa
+      btMiTEJfXo5easr+1ZQGFRqN2XKpVbF0G8kLdedxmonpaws1sYWti/db8y6UqF3UNrhTt+ad
+      1tGcTbDcDsPZ2SZYgUrjQtMWsI2kUapp3l1OE/e3g+2tUu2C9R59rHkX9ryP4E4QNsFtDGET
+      bImwCRYIbED0AG2Mqqqq1q5Cu0JYhLVBxBCoDluHhGIIJJA1QgACWSMEIJA1QgACWSNWgQSy
+      RvQAAlkjBCCQNUIAAlkjBCCQNUIAAlkjBCCQNeIsUJvG5NDr02OkF4K7bzDT5/4GfzNnraUX
+      9nPeZTKWblArSTm4l1y/Jxjn42D3WtdhIC/+ALsPn+aHMsChK9pfz2RqYDczA6Pmn9GW90C1
+      oM1y89In1S8v2159ofRmdXX1zerSC9url738SfWlm3Vpcg7+sfrDBMt8hUfXVr/6YUJ1hV1r
+      W5+S6hMbX65++5/Hq68UXK++WV1d/XNFVvXx91+tXnUopzaVNc9oy3sQQ6A2SynHv0xh9NwZ
+      pi+dAif/GcwdncKXx0sbzSVlx/D3mPuY+ZS2EbeP9sN72h95KzIIH5NDM6W6J0FTg7l55oLJ
+      wZg1z2jbexACaKtI6VwuHMoQC8daCryHDKXwcn3vGjV5sond9l/85kfi3+o2mM54et4qQami
+      gutOGjRg3TPa+B6EANoq+Xnk3t+DHvWv9+jB/bl5Fi4ajUik7tpIwpBnCb9HvdFJZWfZ/nEi
+      2gkjjDbS1jyjje9BTILbMo6OtxrTqxxxpMTiUuK/Xuf1XQYqHIJ5/W1rPWbbE4mCs9v5y/af
+      GPbCMsJ9zWpozTPa8B5ED9CWkaRbu/gGrg18fClLlz5PaKfjxCRW2qlyViIV8O0/lrH2eHd+
+      v2op4b71hkXWPKMN70EIoK3i6Ejn7BwL52IA/JRDdmdLn6NGr9s+TJofRvHWj/n2XtGAlE3M
+      uyuJ83qBlYvCqN/2rXpGG9+DEEBbxdmHvjcvcqlepKeiSxe52denYV+tbsE894wj+zbGkN3q
+      cfgkdNF/I37wqywJ69WwYzFrntHG9yAE0GbxYswEBbF7E6n9oFcmsjdWwYQxjQf/U2tns3BI
+      Ahu3meVrFdL49rgHj05oak5izTPa9h6EQUybppLEbSvYds2LIb0hIyGTB2YvZ7a2biyRG7OC
+      Az2W84zWMt+3m17jrHYVzwU5tc6kOD+W1W8dpNTZ8davsEcILy0ca4r90Pwz2vIehADaATU+
+      TZVqF+6S29RWx5pnvJP3IAQgkDViDiCQNUIAAlkjBCCQNUIAAlkjBCCQNUIAAlkjBCCQNUIA
+      AlkjBCCQNUIAAlkjBCCQNUIAAlkjBCCQNUIAAlkjBCCQNUIAAlkjBCCQNUIAAlkjBCCQNUIA
+      AlkjBCCQNUIAAlkjBCCQNUIAAlkjBCCQNUIAAlkjBCCQNUIAAlkjBCCQNUIAAlkjBCCQNUIA
+      AlkjBCCQNUIAAlnzf9Ey7e5lFOezAAAAAElFTkSuQmCC
+    </thumbnail>
+  </thumbnails>
+</workbook>
